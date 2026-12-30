@@ -1,0 +1,42 @@
+{
+  "name": "mill_flor",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_1_barroom",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_1_eatrooms",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_1_living",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_1_lost",
+        "processors": "cf_structures:mill_loot"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

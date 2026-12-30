@@ -1,0 +1,735 @@
+{
+  "name": "grog_plates",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_1_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_1_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_1_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_2_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_2_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_2_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_3_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_3_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_3_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_4_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_4_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_4_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_5_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_5_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_5_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_6_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_6_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_6_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_7_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_7_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_7_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_8_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_8_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_8_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_9_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_9_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_9_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_10_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_10_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_10_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_11_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_11_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_11_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_12_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_12_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_12_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_13_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_13_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_13_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_14_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_14_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_14_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_15_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_15_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_15_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_16_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_16_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_16_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_17_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_17_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_17_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_18_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_18_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_18_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_19_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_19_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_19_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_20_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_20_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_20_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_21_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_21_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_21_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_22_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_22_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_22_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_23_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_23_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_23_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_24_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_24_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_24_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_25_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_25_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_25_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_26_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_26_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_26_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_27_1",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_27_2",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:grog/plates/grog_plate_27_3",
+        "processors": "cf_structures:grog_archaeology"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 458295683,
+    "separation": 30,
+    "spacing": 95
+  },
+  "structures": [
+    {
+      "structure": "cf_structures:georg",
+      "weight": 1
+    }
+  ]
+}

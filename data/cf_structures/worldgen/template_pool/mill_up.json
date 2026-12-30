@@ -1,0 +1,42 @@
+{
+  "name": "mill_up",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_2_bedroom",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_2_office",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_2_necromancy",
+        "processors": "cf_structures:mill_loot"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:mill_2_lost",
+        "processors": "cf_structures:mill_loot"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

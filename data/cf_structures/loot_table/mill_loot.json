@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "cf_structures:mill_crops",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "cf_structures:mill_food",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "cf_structures:mill_seeds",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "cf_structures:flower",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}

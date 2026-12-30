@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 548742923,
+    "separation": 15,
+    "spacing": 70
+  },
+  "structures": [
+    {
+      "structure": "cf_structures:trader_house",
+      "weight": 1
+    }
+  ]
+}
