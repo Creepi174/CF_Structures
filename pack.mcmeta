@@ -1,7 +1,12 @@
 {
-   "pack": {
-      "description": "Creepflix Structures for Minecraft",
-      "min_format": [101, 1],
-      "max_format": [107, 1]
-   }
+  "pack": {
+    "description": "Creepflix Structures for Minecraft",
+    "pack_format": 107.1
+  },
+  "features": {
+    "enabled": [
+      "minecraft:vanilla",
+      "minecraft:minecart_improvements"
+    ]
+  }
 }

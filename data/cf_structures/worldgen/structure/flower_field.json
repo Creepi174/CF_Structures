@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "minecraft:windswept_hills"
+  ],
+  "project_start_to_heightmap": "WORLD_SURFACE",
+  "max_distance_from_center": 100,
+  "size": 20,
+  "spawn_overrides": {},
+  "start_height": {
+    "absolute": 0
+  },
+  "start_jigsaw_name": "cf_structures:flower_field_entry",
+  "start_pool": "cf_structures:flower_field_base",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "use_expansion_hack": false
+}

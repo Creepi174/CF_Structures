@@ -1,0 +1,654 @@
+{
+  "name": "flower_field_plate",
+  "elements": [
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end1",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end2",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end3",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end4",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end5",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end6",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end7",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 63,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_end8",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big1",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big2",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big3",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big4",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big5",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big6",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big7",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big8",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal1",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal2",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal3",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal4",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal5",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal6",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal7",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal8",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal9",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal10",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal11",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal12",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal13",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal14",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal15",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal16",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal17",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal18",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal19",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal20",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal21",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal22",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal23",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 11,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal24",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal24_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big1_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big2_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big3_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big4_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big5_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big6_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big7_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_big8_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal1_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal2_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal3_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal4_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal5_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal6_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal7_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal8_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal9_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal10_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal11_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal12_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal13_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal14_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal15_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal16_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal17_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal18_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal19_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal20_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal21_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal22_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:flower/flower_plate_smal23_wall",
+        "processors": "cf_structures:flower_field_flowers"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

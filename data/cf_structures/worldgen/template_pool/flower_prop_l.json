@@ -1,0 +1,24 @@
+{
+  "name": "flower_prop_l",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_prop_5_l",
+        "processors": []
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_prop_9_l",
+        "processors": []
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

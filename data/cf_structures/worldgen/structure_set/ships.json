@@ -1,0 +1,26 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 852958469,
+    "separation": 4,
+    "spacing": 70
+  },
+  "structures": [
+    {
+      "structure": "cf_structures:ship_salmon",
+      "weight": 1
+    },
+    {
+      "structure": "cf_structures:ship_dredge",
+      "weight": 1
+    },
+    {
+      "structure": "cf_structures:ship_humber_keel",
+      "weight": 1
+    },
+    {
+      "structure": "cf_structures:ship_smal_sail",
+      "weight": 1
+    }
+  ]
+}

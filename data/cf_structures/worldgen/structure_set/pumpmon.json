@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 789402148,
+    "separation": 1,
+    "spacing": 15
+  },
+  "structures": [
+    {
+      "structure": "cf_structures:pumkin",
+      "weight": 2
+    },
+    {
+      "structure": "cf_structures:melmon",
+      "weight": 3
+    }
+  ]
+}

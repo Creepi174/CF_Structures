@@ -1,0 +1,335 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:bee_nest",
+            "probability": 0.6
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:bee_nest"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:beehive",
+            "probability": 0.6
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beehive"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:bee_nest",
+            "probability": 0.1
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:bee_nest"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:bee_nest",
+            "probability": 0.1111111111
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:bee_nest"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:bee_nest",
+            "probability": 0.1234567901
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:bee_nest"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:bee_nest",
+            "probability": 0.1371742112
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:bee_nest"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:beehive",
+            "probability": 0.1
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beehive"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:beehive",
+            "probability": 0.1111111111
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beehive"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:beehive",
+            "probability": 0.1234567901
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beehive"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:beehive",
+            "probability": 0.1371742112
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:beehive"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "bees": [
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                },
+                {
+                  "entity_data": {
+                    "id": "minecraft:bee"
+                  },
+                  "min_ticks_in_hive": 2400,
+                  "ticks_in_hive": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

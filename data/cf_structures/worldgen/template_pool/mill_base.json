@@ -15,7 +15,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "cf_structures:mill_base_1",
+        "location": "cf_structures:mill_base_2",
         "processors": "cf_structures:mill_loot"
       }
     }

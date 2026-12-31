@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "ingredient": "minecraft:leaf_litter",
+  "result": "minecraft:brown_dye",
+  "experience": 1
+}

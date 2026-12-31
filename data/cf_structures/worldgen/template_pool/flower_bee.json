@@ -1,0 +1,114 @@
+{
+  "name": "flower_bee",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_a_1",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_a_2",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_a_3",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_a_4",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_b_1",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_b_2",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_b_3",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_b_4",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_c_1",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_c_2",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_c_3",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_bee_c_4",
+        "processors": "cf_structures:flower_field_bee"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

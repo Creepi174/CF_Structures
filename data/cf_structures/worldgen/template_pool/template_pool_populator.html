@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Structure Pool Builder</title>
+<style>
+  :root{
+    --bg:#12141a;
+    --panel:#1a1d26;
+    --panel-2:#212533;
+    --border:#2e3444;
+    --text:#dfe3ee;
+    --muted:#8b93a7;
+    --accent:#5b8def;
+    --accent-2:#3d6fd6;
+    --ok:#48c78e;
+    --warn:#f0a020;
+    --err:#e5484d;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:radial-gradient(1200px 600px at 20% -10%, #1b2130, #12141a 60%);
+    color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:14px;
+    line-height:1.45;
+  }
+  .app{max-width:1520px;margin:0 auto;padding:18px}
+  header h1{font-size:18px;margin:0 0 4px;font-weight:700}
+  header p{margin:0;color:var(--muted);font-size:13px}
+
+  .layout{
+    display:grid;
+    grid-template-columns:340px minmax(360px,1fr) minmax(360px,1fr);
+    gap:14px;
+    margin-top:16px;
+    align-items:start;
+  }
+  @media (max-width:1150px){
+    .layout{grid-template-columns:1fr 1fr}
+    #panel-output{grid-column:1/-1}
+  }
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr}
+    #panel-output{grid-column:auto}
+  }
+
+  .panel{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:14px;
+  }
+  .panel h2{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.09em;
+    color:var(--muted);
+    margin:0 0 12px;
+    font-weight:700;
+  }
+
+  .field{margin-bottom:10px}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:4px;letter-spacing:.02em}
+  .hint{display:block;font-size:11px;color:var(--muted);margin-top:4px;opacity:.85}
+
+  input[type=text],input[type=number],select,textarea{
+    width:100%;
+    background:#0f1218;
+    border:1px solid var(--border);
+    color:var(--text);
+    border-radius:8px;
+    padding:7px 9px;
+    font-family:var(--mono);
+    font-size:12.5px;
+    outline:none;
+    transition:border-color .12s, box-shadow .12s;
+  }
+  textarea{resize:vertical;min-height:48px}
+  input:focus,select:focus,textarea:focus{
+    border-color:var(--accent);
+    box-shadow:0 0 0 3px rgba(91,141,239,.16);
+  }
+  select{cursor:pointer}
+
+  /* Dropzone */
+  .dropzone{
+    border:2px dashed var(--border);
+    border-radius:10px;
+    padding:18px 12px;
+    text-align:center;
+    color:var(--muted);
+    cursor:pointer;
+    transition:.15s;
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+    user-select:none;
+  }
+  .dropzone strong{font-size:13px;font-weight:600;color:var(--text)}
+  .dropzone span{font-size:11.5px}
+  .dropzone:hover{border-color:var(--accent);color:var(--text)}
+  .dropzone.over{
+    border-color:var(--accent);
+    background:rgba(91,141,239,.09);
+    color:var(--text);
+  }
+
+  .bulk-row{display:flex;gap:8px;margin-top:10px;align-items:stretch}
+  .bulk-row textarea{flex:1;min-height:52px}
+
+  .list-head{
+    display:flex;align-items:center;gap:8px;
+    margin:14px 0 8px;font-size:12px;color:var(--muted);
+  }
+  .list-head .spacer{flex:1}
+
+  /* Buttons */
+  .btn{
+    background:var(--accent);
+    border:none;color:#fff;
+    padding:8px 14px;border-radius:8px;
+    font-size:13px;font-weight:600;cursor:pointer;
+    transition:background .12s, transform .06s;
+    white-space:nowrap;
+  }
+  .btn:hover{background:var(--accent-2)}
+  .btn:active{transform:translateY(1px)}
+  .btn.secondary{
+    background:transparent;
+    border:1px solid var(--border);
+    color:var(--text);
+  }
+  .btn.secondary:hover{border-color:var(--accent);color:#fff}
+  .btn.tiny{padding:4px 9px;font-size:11.5px;border-radius:7px}
+  .icon-btn{
+    background:transparent;border:1px solid var(--border);color:var(--muted);
+    width:24px;height:24px;border-radius:7px;cursor:pointer;
+    font-size:12px;line-height:1;display:flex;align-items:center;justify-content:center;
+    padding:0;flex:none;
+    transition:.12s;
+  }
+  .icon-btn:hover{border-color:var(--err);color:var(--err)}
+  .icon-btn.reset-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ===== Groups panel ===== */
+  .group-panel{
+    margin-top:12px;
+    background:var(--panel-2);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:10px;
+  }
+  .group-panel-head{
+    display:flex;align-items:center;gap:6px;
+    font-size:11px;text-transform:uppercase;letter-spacing:.08em;
+    color:var(--muted);font-weight:700;margin-bottom:8px;
+  }
+  .group-panel-head .spacer{flex:1}
+  .group-panel-head .g-scale-label{
+    font-size:10px;text-transform:none;letter-spacing:0;font-weight:500;opacity:.8;
+  }
+  .group-panel-head .g-scale-input{
+    width:74px;padding:3px 6px;font-size:11px;border-radius:6px;
+  }
+  #group-list{display:flex;flex-direction:column;gap:6px}
+  .group-row{display:flex;align-items:center;gap:6px}
+  .group-row .g-name{flex:1;min-width:0;padding:5px 7px;font-size:11.5px;border-radius:7px}
+  .group-row .g-weight{flex:0 0 62px;width:62px;padding:5px 7px;font-size:11.5px;border-radius:7px}
+  .group-row .g-info{
+    font-size:10.5px;color:var(--muted);font-family:var(--mono);
+    white-space:nowrap;flex:none;opacity:.85;
+  }
+  .group-add-row{display:flex;gap:6px;margin-top:8px}
+  .group-add-row input{flex:1;padding:5px 7px;font-size:11.5px;border-radius:7px}
+  .group-target-row{
+    display:flex;align-items:center;gap:8px;
+    margin-top:10px;font-size:11.5px;color:var(--muted);
+  }
+  .group-target-row label{flex:none;white-space:nowrap}
+  .group-target-row select{flex:1;padding:5px 7px;font-size:11.5px;border-radius:7px}
+
+  /* Piece rows */
+  #piece-list{display:flex;flex-direction:column;gap:8px}
+  .piece{
+    background:var(--panel-2);
+    border:1px solid var(--border);
+    border-left:3px solid transparent;
+    border-radius:10px;
+    padding:9px;
+    transition:border-color .12s;
+  }
+  .piece.custom{border-left-color:var(--warn)}
+  .piece.invalid{border-color:var(--err);border-left-color:var(--err)}
+
+  .piece-head{display:flex;align-items:center;gap:8px}
+  .piece-head .idx{
+    font-family:var(--mono);font-size:11px;color:var(--muted);
+    width:18px;flex:none;text-align:right;
+  }
+  .piece-head .p-name{flex:1;font-size:12.5px}
+
+  .piece-loc{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    padding:4px 0 0 26px;
+    word-break:break-all;
+    opacity:.9;
+  }
+  .piece.invalid .piece-loc{color:var(--err)}
+
+  .piece-final{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    padding:4px 0 0 26px;
+  }
+  .piece-final b{color:var(--ok);font-weight:600}
+  .piece.invalid .piece-final b{color:var(--err)}
+
+  .piece-fields{
+    display:flex;gap:6px;flex-wrap:wrap;align-items:flex-end;
+    margin-top:8px;padding-left:26px;
+  }
+  .pf{display:flex;flex-direction:column;gap:3px;flex:1 1 82px;min-width:82px}
+  .pf.pf-wide{flex:2 1 160px}
+  .pf.pf-group{flex:1 1 96px;min-width:90px}
+  .pf.pf-weight{flex:0 0 62px;min-width:62px}
+  .pf > span{font-size:10.5px;color:var(--muted);letter-spacing:.03em}
+  .pf input,.pf select{padding:5px 7px;font-size:11.5px;border-radius:7px}
+
+  /* Output */
+  .preview{
+    background:#0d1016;
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:12px;
+    margin:0;
+    font-family:var(--mono);
+    font-size:12px;
+    line-height:1.55;
+    white-space:pre;
+    overflow:auto;
+    max-height:60vh;
+    min-height:180px;
+    color:#cfd6e6;
+  }
+  .output-actions{
+    display:flex;gap:8px;align-items:center;
+    margin-top:10px;flex-wrap:wrap;
+  }
+  .status{font-size:11.5px;color:var(--muted);margin-left:auto}
+  .status.bad{color:var(--err)}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:22px;
+    transform:translate(-50%,20px);
+    background:#222836;border:1px solid var(--border);
+    color:var(--text);padding:9px 16px;border-radius:10px;
+    font-size:13px;opacity:0;pointer-events:none;
+    transition:opacity .2s, transform .2s;
+    z-index:100;box-shadow:0 8px 24px rgba(0,0,0,.45);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Minecraft Structure Pool Builder</h1>
+    <p>Template ausfüllen → Structure-Pieces hineinziehen → Gruppen-Gewichte setzen → JSON exportieren.</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- ===== 1. Template ===== -->
+    <section class="panel" id="panel-template">
+      <h2>1 · Template</h2>
+
+      <div class="field">
+        <label for="pool-name">Pool-Name (Dateiname)</label>
+        <input id="pool-name" type="text" spellcheck="false" placeholder="flower_field_base">
+      </div>
+
+      <div class="field">
+        <label for="prefix">Location-Prefix (Ordner)</label>
+        <input id="prefix" type="text" spellcheck="false" placeholder="cf_structures:flower/">
+        <small class="hint">Der Structure-Name wird immer exakt hinten angefügt.</small>
+      </div>
+
+      <div class="field">
+        <label for="element-type">element_type</label>
+        <select id="element-type">
+          <option value="minecraft:single_pool_element">minecraft:single_pool_element</option>
+          <option value="minecraft:list_pool_element">minecraft:list_pool_element</option>
+          <option value="minecraft:feature_pool_element">minecraft:feature_pool_element</option>
+          <option value="minecraft:empty_pool_element">minecraft:empty_pool_element</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="projection">projection</label>
+        <select id="projection">
+          <option value="terrain_matching">terrain_matching</option>
+          <option value="rigid">rigid</option>
+          <option value="none">none</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="weight">weight (Standard innen)</label>
+        <input id="weight" type="number" min="1" step="1" value="1">
+        <small class="hint">Basis-Gewicht eines Pieces <b>innerhalb</b> seiner Gruppe.</small>
+      </div>
+
+      <div class="field">
+        <label for="processors">processors</label>
+        <input id="processors" type="text" spellcheck="false" placeholder="cf_structures:flower_field_flowers">
+        <small class="hint">Leer lassen → <code>"processors": []</code></small>
+      </div>
+
+      <div class="field">
+        <label for="fallback">fallback</label>
+        <input id="fallback" type="text" spellcheck="false" placeholder="minecraft:empty">
+      </div>
+    </section>
+
+    <!-- ===== 2. Pieces ===== -->
+    <section class="panel" id="panel-pieces">
+      <h2>2 · Structure Pieces</h2>
+
+      <div class="dropzone" id="dropzone">
+        <strong>Dateien / Ordner hierher ziehen</strong>
+        <span>oder klicken zum Auswählen</span>
+      </div>
+      <input id="file-input" type="file" multiple hidden>
+
+      <div class="bulk-row">
+        <textarea id="bulk" rows="2" spellcheck="false"
+          placeholder="flower_plate_end1&#10;flower_plate_end2"></textarea>
+        <button class="btn secondary" id="add-btn" type="button">Hinzufügen</button>
+      </div>
+
+      <!-- Gruppen -->
+      <div class="group-panel">
+        <div class="group-panel-head">
+          <span>Gruppen</span>
+          <span class="spacer"></span>
+          <span class="g-scale-label" title="Gesamt-Gewichtssumme zur Rundung der finalen Gewichte">Präzision</span>
+          <input id="weight-scale" class="g-scale-input" type="number" min="1" step="1" value="1000">
+        </div>
+        <div id="group-list"></div>
+        <div class="group-add-row">
+          <input id="new-group-name" type="text" placeholder="Neue Gruppe…" spellcheck="false">
+          <button class="btn tiny secondary" id="add-group-btn" type="button">+</button>
+        </div>
+        <div class="group-target-row">
+          <label for="active-group">Neue Pieces →</label>
+          <select id="active-group"></select>
+        </div>
+      </div>
+
+      <div class="list-head">
+        <span id="piece-count">0</span> Elemente
+        <span class="spacer"></span>
+        <button class="btn tiny secondary" id="sort-btn" type="button">Sortieren</button>
+        <button class="btn tiny secondary" id="clear-btn" type="button">Leeren</button>
+      </div>
+
+      <div id="piece-list"></div>
+    </section>
+
+    <!-- ===== 3. Output ===== -->
+    <section class="panel" id="panel-output">
+      <h2>3 · JSON</h2>
+      <pre class="preview" id="preview"></pre>
+      <div class="output-actions">
+        <button class="btn" id="download-btn" type="button">⬇ Datei herunterladen</button>
+        <button class="btn secondary" id="copy-btn" type="button">Kopieren</button>
+        <span id="status" class="status"></span>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  const $ = function (sel) { return document.querySelector(sel); };
+
+  /* ============================================================
+     STATE
+     ============================================================ */
+  let uid = 0;
+
+  const state = {
+    name:        'flower_field_base',
+    fallback:    'minecraft:empty',
+    elementType: 'minecraft:single_pool_element',
+    prefix:      'cf_structures:flower/',
+    weight:      1,
+    projection:  'terrain_matching',
+    processors:  'cf_structures:flower_field_flowers',
+
+    /* Gruppen (nur im Editor) */
+    groups:      [],           // [{ name, weight }]
+    activeGroup: '',           // Ziel-Gruppe für neue Pieces
+    scale:       1000,         // Rundungs-Präzision für finale Gewichte
+
+    pieces:      []            // { id, name, linked, group, weight, projection, processors }
+  };
+
+  /* ============================================================
+     DOM
+     ============================================================ */
+  const el = {
+    name:        $('#pool-name'),
+    fallback:    $('#fallback'),
+    elementType: $('#element-type'),
+    prefix:      $('#prefix'),
+    weight:      $('#weight'),
+    projection:  $('#projection'),
+    processors:  $('#processors'),
+    dropzone:    $('#dropzone'),
+    fileInput:   $('#file-input'),
+    bulk:        $('#bulk'),
+    addBtn:      $('#add-btn'),
+    list:        $('#piece-list'),
+    count:       $('#piece-count'),
+    sortBtn:     $('#sort-btn'),
+    clearBtn:    $('#clear-btn'),
+    preview:     $('#preview'),
+    copyBtn:     $('#copy-btn'),
+    downloadBtn: $('#download-btn'),
+    status:      $('#status'),
+    toast:       $('#toast'),
+    /* Gruppen */
+    groupList:   $('#group-list'),
+    newGroupName:$('#new-group-name'),
+    addGroupBtn: $('#add-group-btn'),
+    activeGroup: $('#active-group'),
+    weightScale: $('#weight-scale')
+  };
+
+  /* ============================================================
+     HELPERS
+     ============================================================ */
+  function clampWeight(v) {
+    const n = parseInt(v, 10);
+    return Number.isFinite(n) && n >= 1 ? n : 1;
+  }
+
+  function clampScale(v) {
+    const n = parseInt(v, 10);
+    return Number.isFinite(n) && n >= 1 ? n : 1000;
+  }
+
+  function stripExt(name) {
+    const s = String(name);
+    const out = s.replace(/\.[^./\\]+$/, '');
+    return out || s;
+  }
+
+  /* Prefix + Name -> volle Resource-Location */
+  function composeLocation(prefix, name) {
+    const n = String(name).trim();
+    let p = String(prefix).trim();
+    if (!p) return n;
+    if (p.charAt(p.length - 1) !== '/') p += '/';
+    if (n.indexOf(p) === 0) return n;   // Name enthält den Prefix bereits
+    return p + n;
+  }
+
+  const LOCATION_RE = /^[a-z0-9_.-]+:[a-z0-9/._-]+$/;
+
+  function isValidLocation(loc) {
+    return LOCATION_RE.test(loc);
+  }
+
+  function parseNames(text) {
+    return String(text)
+      .split(/[\r\n,;]+/)
+      .map(function (s) { return s.trim(); })
+      .filter(Boolean)
+      .map(stripExt);
+  }
+
+  let toastTimer = null;
+  function toast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.toast.classList.remove('show'); }, 2200);
+  }
+
+  function flash(btn, msg) {
+    const orig = btn.dataset.orig || btn.textContent;
+    btn.dataset.orig = orig;
+    btn.textContent = msg;
+    clearTimeout(btn._t);
+    btn._t = setTimeout(function () { btn.textContent = orig; }, 1200);
+  }
+
+  /* ============================================================
+     GROUP LOGIC
+     ============================================================ */
+  function groupByName(name) {
+    for (let i = 0; i < state.groups.length; i++) {
+      if (state.groups[i].name === name) return state.groups[i];
+    }
+    return null;
+  }
+
+  /* Berechnet finale Gewichte:
+     P(Piece) = (groupWeight / Σ groupWeight) * (pieceWeight / Σ pieceWeight in Gruppe)
+     final = round(P * scale), min 1                                   */
+  function computeFinalWeights() {
+    const innerSum = {};
+    state.pieces.forEach(function (p) {
+      innerSum[p.group] = (innerSum[p.group] || 0) + p.weight;
+    });
+
+    let totalGroupWeight = 0;
+    state.groups.forEach(function (g) {
+      if ((innerSum[g.name] || 0) > 0) totalGroupWeight += g.weight;
+    });
+
+    const finals = {};
+    state.pieces.forEach(function (p) {
+      const g = groupByName(p.group);
+      const sum = innerSum[p.group] || 0;
+      if (!g || totalGroupWeight <= 0 || sum <= 0) {
+        finals[p.id] = 1;
+        return;
+      }
+      const prob = (g.weight / totalGroupWeight) * (p.weight / sum);
+      let w = Math.round(prob * state.scale);
+      if (w < 1) w = 1;
+      finals[p.id] = w;
+    });
+
+    return finals;
+  }
+
+  /* ============================================================
+     GROUP UI
+     ============================================================ */
+  function createGroupRow(g) {
+    const row = document.createElement('div');
+    row.className = 'group-row';
+    row.dataset.group = g.name;
+
+    const nameInput = document.createElement('input');
+    nameInput.type = 'text';
+    nameInput.className = 'g-name';
+    nameInput.value = g.name;
+    nameInput.spellcheck = false;
+    nameInput.title = 'Gruppenname';
+
+    const weightInput = document.createElement('input');
+    weightInput.type = 'number';
+    weightInput.min = '1';
+    weightInput.step = '1';
+    weightInput.className = 'g-weight';
+    weightInput.value = String(g.weight);
+    weightInput.title = 'Gruppen-Gewicht (wie Gruppen zueinander stehen)';
+
+    const info = document.createElement('span');
+    info.className = 'g-info';
+
+    const delBtn = document.createElement('button');
+    delBtn.type = 'button';
+    delBtn.className = 'icon-btn';
+    delBtn.title = 'Gruppe löschen';
+    delBtn.textContent = '✕';
+
+    row.appendChild(nameInput);
+    row.appendChild(weightInput);
+    row.appendChild(info);
+    row.appendChild(delBtn);
+
+    nameInput.addEventListener('change', function () {
+      renameGroup(g, nameInput.value.trim());
+    });
+
+    weightInput.addEventListener('input', function () {
+      g.weight = clampWeight(weightInput.value);
+      updateOutput();
+    });
+
+    delBtn.addEventListener('click', function () {
+      deleteGroup(g);
+    });
+
+    return row;
+  }
+
+  function renderGroups() {
+    el.groupList.innerHTML = '';
+    state.groups.forEach(function (g) {
+      el.groupList.appendChild(createGroupRow(g));
+    });
+    refreshActiveGroupSelect();
+    refreshPieceGroupSelects();
+    refreshGroupInfo();
+  }
+
+  function refreshActiveGroupSelect() {
+    if (!groupByName(state.activeGroup)) {
+      state.activeGroup = state.groups.length ? state.groups[0].name : '';
+    }
+    el.activeGroup.innerHTML = '';
+    state.groups.forEach(function (g) {
+      const opt = document.createElement('option');
+      opt.value = g.name;
+      opt.textContent = g.name;
+      el.activeGroup.appendChild(opt);
+    });
+    el.activeGroup.value = state.activeGroup;
+  }
+
+  function refreshPieceGroupSelects() {
+    Array.prototype.forEach.call(el.list.children, function (row) {
+      const sel = row.querySelector('select[data-field="group"]');
+      if (!sel) return;
+      const id = Number(row.dataset.id);
+      const p = state.pieces.find(function (x) { return x.id === id; });
+      if (!p) return;
+
+      sel.innerHTML = '';
+      state.groups.forEach(function (g) {
+        const opt = document.createElement('option');
+        opt.value = g.name;
+        opt.textContent = g.name;
+        sel.appendChild(opt);
+      });
+      sel.value = p.group;
+    });
+  }
+
+  function refreshGroupInfo() {
+    const innerSum = {};
+    const counts = {};
+    state.pieces.forEach(function (p) {
+      innerSum[p.group] = (innerSum[p.group] || 0) + p.weight;
+      counts[p.group] = (counts[p.group] || 0) + 1;
+    });
+
+    Array.prototype.forEach.call(el.groupList.children, function (row) {
+      const name = row.dataset.group;
+      const info = row.querySelector('.g-info');
+      if (!info) return;
+      info.textContent = (counts[name] || 0) + '× · Σ' + (innerSum[name] || 0);
+    });
+  }
+
+  function addGroup(name) {
+    name = String(name || '').trim();
+    if (!name) return false;
+    if (groupByName(name)) {
+      toast('Gruppe „' + name + '“ existiert bereits');
+      return false;
+    }
+    state.groups.push({ name: name, weight: 1 });
+    renderGroups();
+    updateOutput();
+    return true;
+  }
+
+  function renameGroup(g, newName) {
+    if (!newName || newName === g.name) { renderGroups(); return; }
+    if (groupByName(newName)) {
+      toast('Gruppe „' + newName + '“ existiert bereits');
+      renderGroups();
+      return;
+    }
+    const oldName = g.name;
+    g.name = newName;
+    state.pieces.forEach(function (p) {
+      if (p.group === oldName) p.group = newName;
+    });
+    if (state.activeGroup === oldName) state.activeGroup = newName;
+    renderGroups();
+    updateOutput();
+  }
+
+  function deleteGroup(g) {
+    if (state.groups.length <= 1) {
+      toast('Mindestens eine Gruppe muss bleiben');
+      return;
+    }
+    const idx = state.groups.indexOf(g);
+    if (idx === -1) return;
+
+    state.groups.splice(idx, 1);
+    const fallbackGroup = state.groups[0].name;
+
+    state.pieces.forEach(function (p) {
+      if (p.group === g.name) p.group = fallbackGroup;
+    });
+    if (state.activeGroup === g.name) state.activeGroup = fallbackGroup;
+
+    renderGroups();
+    updateOutput();
+    toast('Gruppe gelöscht');
+  }
+
+  /* ============================================================
+     PIECE RENDERING
+     ============================================================ */
+  function rowFor(id) {
+    return el.list.querySelector('.piece[data-id="' + id + '"]');
+  }
+
+  function updatePieceRow(p, row) {
+    row = row || rowFor(p.id);
+    if (!row) return;
+
+    const location = composeLocation(state.prefix, p.name);
+    const locEl = row.querySelector('.piece-loc');
+    if (locEl) locEl.textContent = location;
+
+    const valid = isValidLocation(location);
+    row.classList.toggle('invalid', !valid);
+    row.classList.toggle('custom', !p.linked);
+  }
+
+  function createPieceRow(p) {
+    const row = document.createElement('div');
+    row.className = 'piece';
+    row.dataset.id = String(p.id);
+
+    /* --- head --- */
+    const head = document.createElement('div');
+    head.className = 'piece-head';
+
+    const idx = document.createElement('span');
+    idx.className = 'idx';
+    idx.textContent = '0';
+
+    const nameInput = document.createElement('input');
+    nameInput.type = 'text';
+    nameInput.className = 'p-name';
+    nameInput.dataset.field = 'name';
+    nameInput.value = p.name;
+    nameInput.spellcheck = false;
+    nameInput.placeholder = 'structure_name';
+
+    const removeBtn = document.createElement('button');
+    removeBtn.type = 'button';
+    removeBtn.className = 'icon-btn';
+    removeBtn.title = 'Entfernen';
+    removeBtn.textContent = '✕';
+
+    head.appendChild(idx);
+    head.appendChild(nameInput);
+    head.appendChild(removeBtn);
+
+    /* --- location preview --- */
+    const loc = document.createElement('div');
+    loc.className = 'piece-loc';
+
+    /* --- final weight preview --- */
+    const finalEl = document.createElement('div');
+    finalEl.className = 'piece-final';
+
+    /* --- fields --- */
+    const fields = document.createElement('div');
+    fields.className = 'piece-fields';
+
+    // group
+    const gWrap = document.createElement('div');
+    gWrap.className = 'pf pf-group';
+    const gLabel = document.createElement('span');
+    gLabel.textContent = 'group';
+    const gSelect = document.createElement('select');
+    gSelect.dataset.field = 'group';
+    state.groups.forEach(function (gr) {
+      const opt = document.createElement('option');
+      opt.value = gr.name;
+      opt.textContent = gr.name;
+      gSelect.appendChild(opt);
+    });
+    gSelect.value = p.group;
+    gWrap.appendChild(gLabel);
+    gWrap.appendChild(gSelect);
+
+    // weight (innen)
+    const wWrap = document.createElement('div');
+    wWrap.className = 'pf pf-weight';
+    const wLabel = document.createElement('span');
+    wLabel.textContent = 'weight';
+    const wInput = document.createElement('input');
+    wInput.type = 'number';
+    wInput.min = '1';
+    wInput.step = '1';
+    wInput.dataset.field = 'weight';
+    wInput.value = String(p.weight);
+    wWrap.appendChild(wLabel);
+    wWrap.appendChild(wInput);
+
+    // projection
+    const pWrap = document.createElement('div');
+    pWrap.className = 'pf';
+    const pLabel = document.createElement('span');
+    pLabel.textContent = 'projection';
+    const pSelect = document.createElement('select');
+    pSelect.dataset.field = 'projection';
+    ['terrain_matching', 'rigid', 'none'].forEach(function (v) {
+      const opt = document.createElement('option');
+      opt.value = v;
+      opt.textContent = v;
+      pSelect.appendChild(opt);
+    });
+    pSelect.value = p.projection;
+    pWrap.appendChild(pLabel);
+    pWrap.appendChild(pSelect);
+
+    // processors
+    const prWrap = document.createElement('div');
+    prWrap.className = 'pf pf-wide';
+    const prLabel = document.createElement('span');
+    prLabel.textContent = 'processors';
+    const prInput = document.createElement('input');
+    prInput.type = 'text';
+    prInput.dataset.field = 'processors';
+    prInput.value = p.processors;
+    prInput.spellcheck = false;
+    prInput.placeholder = '(leer = [])';
+    prWrap.appendChild(prLabel);
+    prWrap.appendChild(prInput);
+
+    // reset
+    const resetBtn = document.createElement('button');
+    resetBtn.type = 'button';
+    resetBtn.className = 'icon-btn reset-btn';
+    resetBtn.title = 'Auf Template zurücksetzen';
+    resetBtn.textContent = '↺';
+
+    fields.appendChild(gWrap);
+    fields.appendChild(wWrap);
+    fields.appendChild(pWrap);
+    fields.appendChild(prWrap);
+    fields.appendChild(resetBtn);
+
+    row.appendChild(head);
+    row.appendChild(loc);
+    row.appendChild(finalEl);
+    row.appendChild(fields);
+
+    /* --- events --- */
+    nameInput.addEventListener('input', function () {
+      p.name = nameInput.value;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    gSelect.addEventListener('change', function () {
+      p.group = gSelect.value;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    wInput.addEventListener('input', function () {
+      p.weight = clampWeight(wInput.value);
+      p.linked = false;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    pSelect.addEventListener('change', function () {
+      p.projection = pSelect.value;
+      p.linked = false;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    prInput.addEventListener('input', function () {
+      p.processors = prInput.value;
+      p.linked = false;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    removeBtn.addEventListener('click', function () {
+      removePiece(p.id);
+    });
+
+    resetBtn.addEventListener('click', function () {
+      p.linked = true;
+      p.weight = state.weight;
+      p.projection = state.projection;
+      p.processors = state.processors;
+      wInput.value = String(p.weight);
+      pSelect.value = p.projection;
+      prInput.value = p.processors;
+      updatePieceRow(p, row);
+      updateOutput();
+    });
+
+    updatePieceRow(p, row);
+    return row;
+  }
+
+  function renumber() {
+    Array.prototype.forEach.call(el.list.children, function (row, i) {
+      const idx = row.querySelector('.idx');
+      if (idx) idx.textContent = String(i + 1);
+    });
+    el.count.textContent = String(state.pieces.length);
+  }
+
+  function rebuildList() {
+    el.list.innerHTML = '';
+    state.pieces.forEach(function (p) {
+      el.list.appendChild(createPieceRow(p));
+    });
+    renumber();
+    updateOutput();
+  }
+
+  function removePiece(id) {
+    const i = state.pieces.findIndex(function (p) { return p.id === id; });
+    if (i === -1) return;
+    state.pieces.splice(i, 1);
+    const row = rowFor(id);
+    if (row && row.parentNode) row.parentNode.removeChild(row);
+    renumber();
+    updateOutput();
+  }
+
+  /* ============================================================
+     ADDING PIECES
+     ============================================================ */
+  function addNames(names) {
+    let added = 0;
+    let skipped = 0;
+
+    names.forEach(function (raw) {
+      const name = String(raw).trim();
+      if (!name) return;
+
+      if (state.pieces.some(function (p) { return p.name === name; })) {
+        skipped++;
+        return;
+      }
+
+      const p = {
+        id: ++uid,
+        name: name,
+        linked: true,
+        group: state.activeGroup,
+        weight: state.weight,
+        projection: state.projection,
+        processors: state.processors
+      };
+
+      state.pieces.push(p);
+      el.list.appendChild(createPieceRow(p));
+      added++;
+    });
+
+    renumber();
+    updateOutput();
+    return { added: added, skipped: skipped };
+  }
+
+  function addFromBulk() {
+    const names = parseNames(el.bulk.value);
+    if (!names.length) return;
+    const res = addNames(names);
+    el.bulk.value = '';
+    toast(res.added + ' hinzugefügt' + (res.skipped ? ', ' + res.skipped + ' übersprungen' : ''));
+  }
+
+  /* ============================================================
+     DRAG & DROP
+     ============================================================ */
+  let dragDepth = 0;
+
+  el.dropzone.addEventListener('dragenter', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    dragDepth++;
+    el.dropzone.classList.add('over');
+  });
+
+  el.dropzone.addEventListener('dragleave', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    dragDepth--;
+    if (dragDepth <= 0) {
+      dragDepth = 0;
+      el.dropzone.classList.remove('over');
+    }
+  });
+
+  el.dropzone.addEventListener('dragover', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy';
+  });
+
+  window.addEventListener('dragover', function (e) { e.preventDefault(); });
+  window.addEventListener('drop', function (e) { e.preventDefault(); });
+
+  function walkEntry(entry, out, depth) {
+    depth = depth || 0;
+    if (!entry || depth > 12) return Promise.resolve();
+
+    if (entry.isFile) {
+      return new Promise(function (resolve) {
+        entry.file(
+          function (f) { out.push(f.name); resolve(); },
+          function () { resolve(); }
+        );
+      });
+    }
+
+    if (entry.isDirectory) {
+      const reader = entry.createReader();
+      let chain = Promise.resolve();
+
+      function readBatch() {
+        return new Promise(function (resolve) {
+          reader.readEntries(
+            function (batch) { resolve(Array.from(batch || [])); },
+            function () { resolve([]); }
+          );
+        });
+      }
+
+      function next() {
+        return readBatch().then(function (batch) {
+          if (!batch.length) return;
+          let c = Promise.resolve();
+          batch.forEach(function (child) {
+            c = c.then(function () { return walkEntry(child, out, depth + 1); });
+          });
+          return c.then(next);
+        });
+      }
+
+      return chain.then(next);
+    }
+
+    return Promise.resolve();
+  }
+
+  el.dropzone.addEventListener('drop', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    dragDepth = 0;
+    el.dropzone.classList.remove('over');
+
+    const dt = e.dataTransfer;
+    if (!dt) return;
+
+    /* 1) Entries synchron einsammeln (vor dem ersten await!) */
+    const items = dt.items ? Array.from(dt.items) : [];
+    const entries = [];
+
+    items.forEach(function (it) {
+      if (it.kind !== 'file') return;
+      const entry = (typeof it.webkitGetAsEntry === 'function') ? it.webkitGetAsEntry() : null;
+      if (entry) entries.push(entry);
+    });
+
+    if (entries.length) {
+      const collected = [];
+      let chain = Promise.resolve();
+      entries.forEach(function (entry) {
+        chain = chain.then(function () { return walkEntry(entry, collected, 0); });
+      });
+
+      chain.then(function () {
+        const names = collected.map(stripExt);
+        if (!names.length) { toast('Keine Dateien gefunden'); return; }
+        const res = addNames(names);
+        toast(res.added + ' hinzugefügt' + (res.skipped ? ', ' + res.skipped + ' übersprungen' : ''));
+      });
+      return;
+    }
+
+    /* 2) Fallback: klassische Dateiliste */
+    if (dt.files && dt.files.length) {
+      const names = Array.from(dt.files).map(function (f) { return stripExt(f.name); });
+      const res = addNames(names);
+      toast(res.added + ' hinzugefügt' + (res.skipped ? ', ' + res.skipped + ' übersprungen' : ''));
+      return;
+    }
+
+    /* 3) Fallback: Text */
+    const text = dt.getData ? dt.getData('text/plain') : '';
+    const names = parseNames(text || '');
+    if (names.length) {
+      const res = addNames(names);
+      toast(res.added + ' hinzugefügt' + (res.skipped ? ', ' + res.skipped + ' übersprungen' : ''));
+    }
+  });
+
+  /* ============================================================
+     TEMPLATE FIELD EVENTS
+     ============================================================ */
+  function propagate(key, value) {
+    state.pieces.forEach(function (p) {
+      if (!p.linked) return;
+      p[key] = value;
+      const row = rowFor(p.id);
+      if (!row) return;
+      const input = row.querySelector('[data-field="' + key + '"]');
+      if (input) input.value = String(value);
+      updatePieceRow(p, row);
+    });
+  }
+
+  el.name.addEventListener('input', function () {
+    state.name = el.name.value;
+    updateOutput();
+  });
+
+  el.fallback.addEventListener('input', function () {
+    state.fallback = el.fallback.value;
+    updateOutput();
+  });
+
+  el.elementType.addEventListener('change', function () {
+    state.elementType = el.elementType.value;
+    updateOutput();
+  });
+
+  el.prefix.addEventListener('input', function () {
+    state.prefix = el.prefix.value;
+    state.pieces.forEach(function (p) { updatePieceRow(p); });
+    updateOutput();
+  });
+
+  el.weight.addEventListener('input', function () {
+    state.weight = clampWeight(el.weight.value);
+    propagate('weight', state.weight);
+    updateOutput();
+  });
+
+  el.projection.addEventListener('change', function () {
+    state.projection = el.projection.value;
+    propagate('projection', state.projection);
+    updateOutput();
+  });
+
+  el.processors.addEventListener('input', function () {
+    state.processors = el.processors.value;
+    propagate('processors', state.processors);
+    updateOutput();
+  });
+
+  /* ============================================================
+     GROUP FIELD EVENTS
+     ============================================================ */
+  el.addGroupBtn.addEventListener('click', function () {
+    if (addGroup(el.newGroupName.value)) {
+      el.newGroupName.value = '';
+    }
+  });
+
+  el.newGroupName.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (addGroup(el.newGroupName.value)) {
+        el.newGroupName.value = '';
+      }
+    }
+  });
+
+  el.activeGroup.addEventListener('change', function () {
+    state.activeGroup = el.activeGroup.value;
+  });
+
+  el.weightScale.addEventListener('input', function () {
+    state.scale = clampScale(el.weightScale.value);
+    updateOutput();
+  });
+
+  /* ============================================================
+     BUTTONS
+     ============================================================ */
+  el.dropzone.addEventListener('click', function () {
+    el.fileInput.click();
+  });
+
+  el.fileInput.addEventListener('change', function () {
+    const names = Array.from(el.fileInput.files).map(function (f) { return stripExt(f.name); });
+    if (names.length) {
+      const res = addNames(names);
+      toast(res.added + ' hinzugefügt' + (res.skipped ? ', ' + res.skipped + ' übersprungen' : ''));
+    }
+    el.fileInput.value = '';
+  });
+
+  el.addBtn.addEventListener('click', addFromBulk);
+
+  el.bulk.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+      e.preventDefault();
+      addFromBulk();
+    }
+  });
+
+  el.sortBtn.addEventListener('click', function () {
+    state.pieces.sort(function (a, b) {
+      return a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' });
+    });
+    rebuildList();
+    toast('Sortiert');
+  });
+
+  el.clearBtn.addEventListener('click', function () {
+    if (!state.pieces.length) return;
+    if (!window.confirm('Alle ' + state.pieces.length + ' Pieces entfernen?')) return;
+    state.pieces = [];
+    rebuildList();
+    toast('Liste geleert');
+  });
+
+  /* ============================================================
+     JSON BUILD
+     ============================================================ */
+  function buildJson(finals) {
+    finals = finals || computeFinalWeights();
+
+    const elements = state.pieces.map(function (p) {
+      const element = {
+        element_type: state.elementType,
+        projection: p.projection,
+        location: composeLocation(state.prefix, p.name)
+      };
+
+      // processors: leer -> [] ; sonst String
+      const proc = String(p.processors).trim();
+      element.processors = proc ? proc : [];
+
+      return {
+        weight: finals[p.id] || 1,
+        element: element
+      };
+    });
+
+    return {
+      name: state.name,
+      elements: elements,
+      fallback: String(state.fallback).trim() || 'minecraft:empty'
+    };
+  }
+
+  function jsonText() {
+    return JSON.stringify(buildJson(), null, 2) + '\n';
+  }
+
+  function updateOutput() {
+    const finals = computeFinalWeights();
+
+    /* finale Gewichte pro Piece anzeigen */
+    state.pieces.forEach(function (p) {
+      const row = rowFor(p.id);
+      if (!row) return;
+      const f = row.querySelector('.piece-final');
+      if (f) f.innerHTML = '→ weight: <b>' + (finals[p.id] || 1) + '</b>';
+    });
+
+    refreshGroupInfo();
+
+    el.preview.textContent = JSON.stringify(buildJson(finals), null, 2) + '\n';
+
+    const invalid = state.pieces.filter(function (p) {
+      return !isValidLocation(composeLocation(state.prefix, p.name));
+    }).length;
+
+    if (invalid > 0) {
+      el.status.textContent = invalid + ' ungültige Location(s)';
+      el.status.classList.add('bad');
+    } else {
+      el.status.textContent = state.pieces.length + ' Element(e)';
+      el.status.classList.remove('bad');
+    }
+  }
+
+  /* ============================================================
+     EXPORT
+     ============================================================ */
+  el.downloadBtn.addEventListener('click', function () {
+    const text = jsonText();
+    const blob = new Blob([text], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+
+    const safeName = (state.name || 'structure_pool').replace(/[^a-zA-Z0-9_.-]/g, '_');
+
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = safeName + '.json';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+    toast('Download: ' + safeName + '.json');
+  });
+
+  el.copyBtn.addEventListener('click', function () {
+    const text = jsonText();
+
+    function fallbackCopy() {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (err) { /* ignore */ }
+      document.body.removeChild(ta);
+      flash(el.copyBtn, 'Kopiert!');
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        flash(el.copyBtn, 'Kopiert!');
+      }, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+
+  /* ============================================================
+     INIT
+     ============================================================ */
+  function syncFormFromState() {
+    el.name.value        = state.name;
+    el.fallback.value    = state.fallback;
+    el.elementType.value = state.elementType;
+    el.prefix.value      = state.prefix;
+    el.weight.value      = String(state.weight);
+    el.projection.value  = state.projection;
+    el.processors.value  = state.processors;
+    el.weightScale.value = String(state.scale);
+  }
+
+  syncFormFromState();
+
+  /* Standard-Gruppe anlegen, bevor Pieces hinzugefügt werden */
+  state.groups.push({ name: 'default', weight: 1 });
+  state.activeGroup = 'default';
+  renderGroups();
+
+  /* Beispiel-Pieces vorbelegen (entspricht der Beispieldatei) */
+  addNames([
+    'flower_plate_end1', 'flower_plate_end2', 'flower_plate_end3', 'flower_plate_end4',
+    'flower_plate_end5', 'flower_plate_end6', 'flower_plate_end7', 'flower_plate_end8'
+  ]);
+
+  updateOutput();
+
+})();
+</script>
+</body>
+</html>

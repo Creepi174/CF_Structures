@@ -1,0 +1,20 @@
+  // ============================================================================
+  // WHY THIS FILE HAS A "count": 0 PLACEMENT:
+  //
+  // This placed feature is meant to disable vanilla melons (same as patch_melon.json).
+  // However, if two different placed features reference the same configured feature
+  // (minecraft:melon) and have identical placement lists (both empty []), Minecraft's
+  // internal feature sorter treats them as EQUAL. That causes a false feature-order
+  // cycle, corrupts the per-step feature index, and crashes chunk generation with:
+  //   java.lang.IndexOutOfBoundsException: Index -1 out of bounds
+  // (See Mojira MC-309189 / MC-252369.)
+  //
+  // The fix is to make this placed feature's placement list UNIQUE. Adding a count
+  // of 0 places zero melons (so it still disables them) but changes the record so it
+  // is no longer equal to patch_melon.json.
+  //
+  // DO NOT REMOVE THE count PARAMETER. If you do, and your PC becomes a supanova,
+  // don't you dare blame me for the infection outbreak that will hunt you down.
+  //
+  // Time wasted on this bug: 3h
+  // ============================================================================

@@ -1,0 +1,656 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.2143
+          },
+          "output_state": {
+            "Name": "minecraft:fern"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.8182
+          },
+          "output_state": {
+            "Name": "minecraft:short_grass"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:green_wool",
+            "probability": 0.75
+          },
+          "output_state": {
+            "Name": "minecraft:bush"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:green_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:light_blue_wool",
+            "probability": 0.4762
+          },
+          "output_state": {
+            "Name": "minecraft:blue_orchid"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:light_blue_wool",
+            "probability": 0.9091
+          },
+          "output_state": {
+            "Name": "minecraft:cornflower"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:light_blue_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:orange_wool",
+            "probability": 0.3684
+          },
+          "output_state": {
+            "Name": "minecraft:tall_dry_grass"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:orange_wool",
+            "probability": 0.5833
+          },
+          "output_state": {
+            "Name": "minecraft:short_dry_grass"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:orange_wool",
+            "probability": 0.8
+          },
+          "output_state": {
+            "Name": "minecraft:wheat",
+            "Properties": {
+              "age": "7"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:orange_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:pink_wool",
+            "probability": 0.4545
+          },
+          "output_state": {
+            "Name": "minecraft:allium"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:pink_wool",
+            "probability": 0.8333
+          },
+          "output_state": {
+            "Name": "minecraft:pink_tulip"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:pink_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:purple_wool",
+            "probability": 0.3125
+          },
+          "output_state": {
+            "Name": "minecraft:orange_tulip"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:purple_wool",
+            "probability": 0.4545
+          },
+          "output_state": {
+            "Name": "minecraft:pink_tulip"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:purple_wool",
+            "probability": 0.8333
+          },
+          "output_state": {
+            "Name": "minecraft:white_tulip"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:purple_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:red_wool",
+            "probability": 0.4412
+          },
+          "output_state": {
+            "Name": "minecraft:poppy"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:red_wool",
+            "probability": 0.3684
+          },
+          "output_state": {
+            "Name": "minecraft:sweet_berry_bush",
+            "Properties": {
+              "age": "3"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:red_wool",
+            "probability": 0.8333
+          },
+          "output_state": {
+            "Name": "minecraft:red_tulip"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:red_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.2703
+          },
+          "output_state": {
+            "Name": "minecraft:dandelion"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.037
+          },
+          "output_state": {
+            "Name": "minecraft:golden_dandelion"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0385
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "north",
+              "flower_amount": "1"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.04
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "north",
+              "flower_amount": "2"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0417
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "north",
+              "flower_amount": "3"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0435
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "north",
+              "flower_amount": "4"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0455
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "south",
+              "flower_amount": "1"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0476
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "south",
+              "flower_amount": "2"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.05
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "south",
+              "flower_amount": "3"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0526
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "south",
+              "flower_amount": "4"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0556
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "west",
+              "flower_amount": "1"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0588
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "west",
+              "flower_amount": "2"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0625
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "west",
+              "flower_amount": "3"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0667
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "west",
+              "flower_amount": "4"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0714
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "east",
+              "flower_amount": "1"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0769
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "east",
+              "flower_amount": "2"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0833
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "east",
+              "flower_amount": "3"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.0909
+          },
+          "output_state": {
+            "Name": "minecraft:wildflowers",
+            "Properties": {
+              "facing": "east",
+              "flower_amount": "4"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:yellow_wool",
+            "probability": 0.8
+          },
+          "output_state": {
+            "Name": "minecraft:oxeye_daisy"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:yellow_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:white_wool",
+            "probability": 0.4545
+          },
+          "output_state": {
+            "Name": "minecraft:lily_of_the_valley"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "random_block_match",
+            "block": "minecraft:white_wool",
+            "probability": 0.8333
+          },
+          "output_state": {
+            "Name": "minecraft:azure_bluet"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "block_match",
+            "block": "minecraft:white_wool"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        }
+      ]
+    }
+  ]
+}

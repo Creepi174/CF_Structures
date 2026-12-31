@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": "minecraft:jukebox",
+  "result": "minecraft:diamond",
+  "experience": 1
+}

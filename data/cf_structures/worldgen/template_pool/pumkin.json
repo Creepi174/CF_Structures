@@ -1,0 +1,66 @@
+{
+  "name": "pumkin",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:empty_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_1c",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_1n",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_2c",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_2n",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_3n",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/pukin_piece_b",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

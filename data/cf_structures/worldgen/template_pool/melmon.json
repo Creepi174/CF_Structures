@@ -1,0 +1,48 @@
+{
+  "name": "melmon",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:empty_pool_element"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/melmon_piece_1",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/melmon_piece_2",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/melmon_piece_n1",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:pumpmon/melmon_piece_n2",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

@@ -1,0 +1,64 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:vault"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:vault"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:clear"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:vault"
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:vault"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "id": "minecraft:vault",
+              "config": {
+                "loot_table": "cf_structures:ship_lower_freight_vault",
+                "key_item": {
+                  "id": "minecraft:trial_key",
+                  "count": 1
+                }
+              },
+              "server_data": {
+                "rewarded_players": [],
+                "state_updating_resumes_at": 0,
+                "items_to_eject": [],
+                "total_ejections_needed": 0
+              },
+              "shared_data": {
+                "connected_players": [],
+                "connected_particles_range": 4.5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

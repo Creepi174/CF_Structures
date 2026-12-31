@@ -1,0 +1,24 @@
+{
+  "name": "flower_deer",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_deer1",
+        "processors": []
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "cf_structures:flower/flower_deer2",
+        "processors": []
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

@@ -1,0 +1,45 @@
+# Green
+- Fern = 6
+- short grass = 18
+- bush = 3
+- air = 1
+
+# Light blue
+- blue orchid = 10
+- cornflower = 10
+- air = 1
+
+# Orange
+- tall dry grass = 7
+- short dry grass = 7
+- wheat = 4
+- air = 1
+
+# Pink
+- allium = 10
+- pink tulip = 10
+- air = 2
+
+# Purple
+- orange tulip = 10
+- pink tulip = 10
+- white tulip = 10
+- air = 2
+
+# Red
+- poppy = 15
+- sweet berry = 7
+- red tulip = 10
+- air = 2
+
+# Yellow
+- dandalion = 10
+- golden dandalion = 1
+- wildflowers = 16       # one for every of the block 16 variants
+- oxydaisy = 8
+- air = 2
+
+# White
+- lilly of the vally = 10
+- azure bluet = 10
+- air = 2

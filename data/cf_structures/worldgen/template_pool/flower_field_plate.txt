@@ -1,0 +1,3 @@
+- end peace = 7
+- same type again (no awll / wall) = 5
+- other type = 2

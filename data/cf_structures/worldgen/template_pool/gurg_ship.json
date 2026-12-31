@@ -7,7 +7,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_full_1",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -16,7 +16,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_full_2",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -25,7 +25,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_full_2",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -34,7 +34,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_low_1",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -43,7 +43,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_low_2",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -52,7 +52,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_low_3",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -61,7 +61,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_med_1",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -70,7 +70,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_med_2",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     },
     {
@@ -79,7 +79,7 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "cf_structures:boat_gurg_med_3",
-        "processors": []
+        "processors": "cf_structures:gurg_ship_vault_fix"
       }
     }
   ],

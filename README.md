@@ -1,4 +1,4 @@
-Currently findable structures: 6
+Currently findable structures: 10
 
 CF Structures adds a collection of handcrafted structures to your Minecraft world, giving you more things to discover while exploring.
 
@@ -6,7 +6,7 @@ The focus is on keeping everything close to vanilla. Structures are designed to 
 
 Here's what you can expect:
 
-- Handcrafted structures that fit the vanilla aesthetic.
+- Handcrafted structures that fit the vanilla aesthetic and look beautiful.
 - Natural generation with enough space between structures. No running into the same building every 100 blocks.
 - Loot adjustments with rewards that are actually worth finding.
 - World generation designed to blend naturally into the existing Minecraft world.

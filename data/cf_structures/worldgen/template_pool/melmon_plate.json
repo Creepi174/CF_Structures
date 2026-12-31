@@ -1,0 +1,96 @@
+{
+  "name": "melmon_plate",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_1",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_2",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_3",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_4",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_5",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_6",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_7",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_8",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_9",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "terrain_matching",
+        "location": "cf_structures:pumpmon/melmon_plate_10",
+        "processors": "cf_structures:no_water_spawn"
+      }
+    }
+  ],
+  "fallback": "minecraft:empty"
+}
